@@ -1,0 +1,121 @@
+# ============================================
+# —борка: CMake
+# ============================================
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+CMakeScripts/
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+compile_commands.json
+*.cmake.stamp
+Makefile
+*.ninja
+.ninja_deps
+.ninja_log
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.exp
+
+# ============================================
+# —борка: qmake
+# ============================================
+# qmake генерирует Makefile* и .qmake.stash
+Makefile*
+*.qmake.stash
+qmake.conf
+
+# ============================================
+# Qt Creator (IDE)
+# ============================================
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.autosave
+*.autosave.*
+*.workspace
+*.workspace.*
+*.user
+CMakeLists.txt.user
+CMakeLists.txt.user.*
+*.db
+*.session
+.qtc_clangd/
+.clangd/
+
+# Qt Creator временные и логи
+*.log
+*.qmlproject.user
+*.qmlproject.user.*
+
+# ============================================
+# Qt: сгенерированные MOC/UIC/RCC файлы
+# ============================================
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.moc
+*.moc.cpp
+qmlcache/
+*.qmlc
+*.jsc
+
+# ============================================
+# MinGW / MSVC / Clang артефакты
+# ============================================
+*.o
+*.obj
+*.lo
+*.la
+*.gch
+*.pch
+*.idb
+*.tlh
+*.tli
+*.sbr
+*.bsc
+*.map
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ============================================
+# Qt: переводы и локализаци€
+# ============================================
+*.qm
+# (если переводы генерируютс€ Ч раскомментируйте)
+# *.ts
+
+# ============================================
+# ѕрочее
+# ============================================
+*.swp
+*.swo
+*~
+.DS_Store
+.idea/
+.vscode/
+*.dSYM/
+.vs/
+*.suo
+*.user
+*.VC.db
+*.VC.VC.opendb
